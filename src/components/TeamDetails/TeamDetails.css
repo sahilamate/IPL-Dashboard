@@ -1,0 +1,167 @@
+.team-details {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 40px;
+    padding-bottom: 40px;
+}
+
+.team-details .latest-heading {
+    color: white;
+    font-size: 32px;
+    font-weight: bold;
+
+}
+
+.team-details .banner-section {
+    margin-top: 40px;
+    width: 70vw;
+
+}
+
+.team-details .banner-section img {
+    width: 100%;
+}
+
+.team-details .latest-match {
+    background-color: rgb(0, 0, 44);
+    width: 70vw;
+    border-radius: 10px;
+
+}
+
+.latest-match {
+    /* display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+   */
+    display: flex;
+    justify-content: space-between;
+    padding: 30px 0px; 
+
+}
+
+.latest-match .latest-match-name {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 20px;
+    padding: 0px 24px;
+    width: 20vw;
+}
+
+.latest-match .latest-match-name h1 {
+    color: white;
+    font-weight: bold;
+    font-size: 24px;
+}
+
+.latest-match img {
+    width: 24vw;
+}
+
+.latest-match .latest-match-name p {
+    color: #ffffff;
+}
+
+
+
+.latest-match .latest-match-innings {
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-end;
+    gap: 10px;
+    padding: 0px 24px;
+    width: 20vw;
+}
+
+.latest-match .latest-match-innings .title {
+    font-weight: bold;
+    font-size: 20px;
+    text-align: right;
+    white-space: nowrap;
+}
+
+.latest-match .latest-match-innings p {
+    white-space: nowrap;
+}
+
+.team-details ul {
+    width: 70vw;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px 40px;
+    flex-wrap: wrap;
+
+}
+
+.team-details ul li {
+    list-style: none;
+    background-color: rgb(0, 0, 44);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+    min-height: 300px;
+    gap: 10px;
+    padding: 20px 14px;
+
+}
+
+.team-details ul li img {
+    width: 120px;
+    margin-bottom: 14px;
+}
+
+.team-details ul li h2 {
+    color: white;
+    font-weight: 600;
+    font-size: 18px;
+    text-align: center;
+}
+
+.team-details ul li p {
+    color: white;
+    font-weight: 400;
+    font-size: 16px;
+    text-align: center;
+    line-height: 24px;
+
+}
+
+@media (max-width: 1200px) {
+    .team-details ul li img {
+        width: 90px;
+    }
+
+    .latest-match{
+        display: flex;
+        flex-wrap: wrap;
+    }
+    
+    
+
+    .latest-match hr{
+        /* border: 2px solid white; */
+    }
+
+    .latest-match .latest-match-innings .title {
+        
+    }
+
+    .latest-match .latest-match-innings p {
+        
+    }
+}
+
+@media (max-width: 992px) {
+
+    .team-details ul {
+        grid-template-columns: 1fr 1fr;
+    }
+
+}
